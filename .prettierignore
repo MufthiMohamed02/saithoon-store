@@ -1,0 +1,11 @@
+pnpm-lock.yaml
+node_modules
+.pnpm-store
+.tools
+.next
+dist
+coverage
+.artifacts
+next-env.d.ts
+# Preserve the original engineering instructions.
+AGENTS.md

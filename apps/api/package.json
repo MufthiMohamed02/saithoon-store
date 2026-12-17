@@ -1,0 +1,32 @@
+{
+  "name": "@saithoon/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@fastify/swagger": "9.9.4",
+    "@saithoon/catalog": "workspace:*",
+    "@saithoon/identity": "workspace:*",
+    "@saithoon/integrations": "workspace:*",
+    "@saithoon/shared-kernel": "workspace:*",
+    "@saithoon/config": "workspace:*",
+    "@saithoon/contracts": "workspace:*",
+    "@saithoon/database": "workspace:*",
+    "fastify": "5.12.8",
+    "zod": "4.6.7",
+    "sharp": "0.35.5",
+    "@saithoon/cart": "workspace:*",
+    "@saithoon/inventory": "workspace:*",
+    "@saithoon/promotions": "workspace:*",
+    "@saithoon/orders": "workspace:*",
+    "@saithoon/payments": "workspace:*",
+    "@saithoon/checkout": "workspace:*",
+    "@saithoon/fulfillment": "workspace:*"
+  }
+}

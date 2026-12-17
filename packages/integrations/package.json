@@ -1,0 +1,22 @@
+{
+  "name": "@saithoon/integrations",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@saithoon/contracts": "workspace:*",
+    "@saithoon/database": "workspace:*",
+    "@saithoon/shared-kernel": "workspace:*",
+    "drizzle-orm": "0.45.4"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

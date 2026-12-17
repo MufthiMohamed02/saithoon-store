@@ -1,0 +1,23 @@
+{
+  "name": "@saithoon/payments",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@saithoon/contracts": "workspace:*",
+    "@saithoon/database": "workspace:*",
+    "@saithoon/integrations": "workspace:*",
+    "@saithoon/shared-kernel": "workspace:*",
+    "drizzle-orm": "0.45.4"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@saithoon/worker",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@saithoon/config": "workspace:*",
+    "@saithoon/database": "workspace:*",
+    "@saithoon/catalog": "workspace:*",
+    "@saithoon/checkout": "workspace:*",
+    "@saithoon/integrations": "workspace:*",
+    "@saithoon/notifications": "workspace:*"
+  }
+}
